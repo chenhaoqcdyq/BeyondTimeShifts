@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <h1>Beyond Time Shifts</h1>
@@ -80,6 +82,7 @@ python demo_single_video.py --weights ./avsync_eval_weights.pt --video /path/to/
 
 > Trained your own model? Convert its DeepSpeed checkpoint to a single `.pt` once:
 > `python tools/convert_checkpoint.py --ckpt_dir /path/to/your.ckpt --out ./avsync_eval_weights.pt`
+> `--ckpt_dir` must contain `checkpoint/mp_rank_00_model_states.pt` (the DeepSpeed model-states file).
 
 `transformers==4.57.1`, `qwen-omni-utils==0.0.8`; base weights download from the HF
 Hub on first run. For training: `pip install -r requirements_train.txt`.
